@@ -1,1 +1,14 @@
-[]
+{
+  "work": {
+    "description": "Work-related emails including meetings, deadlines, and business communications"
+  },
+  "Spring setting": {
+    "description": "please get all the spring colors out and all the appliances for cooking."
+  },
+  "Fall setting": {
+    "description": "please get all the fall colors, like brown light red and all the such"
+  },
+  "My head and shoulder": {
+    "description": "I had a sharp paint in my head and shoulder. How are they connected"
+  }
+}
